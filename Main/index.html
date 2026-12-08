@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WINDAY — Download App</title>
+  <link rel="icon" type="image/png" href="Assets/WINDAY.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Center Logo, Bold Name & Tagline -->
+    <div class="logo-wrap">
+      <img src="Assets/WINDAY.png" alt="WINDAY Logo">
+    </div>
+    <h1 class="brand-name">WINDAY</h1>
+    <p class="tagline">Track every day. Build unstoppable consistency.</p>
+
+    <!-- Link Text Box + Copy Button -->
+    <div class="link-box-wrapper">
+      <input type="text" id="app-link-input" value="windaybyharshal.vercel.app" readonly>
+      <button type="button" class="copy-btn" id="copy-btn">Copy</button>
+    </div>
+
+    <!-- Visual Install Guides (Android 1-4 & Windows 1-3) -->
+    <section class="guides-section">
+      <h2 class="guides-title">How to Install Winday</h2>
+
+      <!-- Android Guide (4 Steps) -->
+      <div class="guide-card">
+        <h3>Android (Chrome)</h3>
+        <div class="steps-image-grid grid-4">
+          <div class="step-item">
+            <img src="Assets/Android1.png" alt="Android Step 1">
+            <p><span class="step-num">1</span> Copy the link above &amp; open in <strong>Chrome</strong>.</p>
+          </div>
+          <div class="step-item">
+            <img src="Assets/Android2.png" alt="Android Step 2">
+            <p><span class="step-num">2</span> Tap the <strong>three dots (⋮)</strong> at the top right.</p>
+          </div>
+          <div class="step-item">
+            <img src="Assets/Android3.png" alt="Android Step 3">
+            <p><span class="step-num">3</span> Tap <strong>Add to Home screen</strong>.</p>
+          </div>
+          <div class="step-item">
+            <img src="Assets/Android4.png" alt="Android Step 4">
+            <p><span class="step-num">4</span> Tap <strong>Install</strong> to add Winday to your phone.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Windows Guide (3 Steps) -->
+      <div class="guide-card">
+        <h3>Windows (Chrome / Edge)</h3>
+        <div class="steps-image-grid grid-3">
+          <div class="step-item">
+            <img src="Assets/Windows1.png" alt="Windows Step 1">
+            <p><span class="step-num">1</span> Open the link in <strong>Chrome</strong> or <strong>Edge</strong> on PC.</p>
+          </div>
+          <div class="step-item">
+            <img src="Assets/Windows2.png" alt="Windows Step 2">
+            <p><span class="step-num">2</span> Click the <strong>Install icon</strong> in the address bar.</p>
+          </div>
+          <div class="step-item">
+            <img src="Assets/Windows3.png" alt="Windows Step 3">
+            <p><span class="step-num">3</span> Click <strong>Install</strong> to launch as a desktop app.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Help / Contact Us Section -->
+    <section class="help-section">
+      <h3>Need Help? Contact Us</h3>
+      <p>Email: <a href="mailto:winday.support@gmail.com">winday.support@gmail.com</a></p>
+    </section>
+  </div>
+
+  <!-- Support Us Popup Modal -->
+  <div class="modal-overlay" id="support-modal">
+    <div class="modal-card">
+      <h2>Support Us</h2>
+      <p id="support-text">
+        Winday is built independently and free for everyone. If it helps you stay consistent, consider supporting future updates!
+      </p>
+
+      <!-- PhonePe QR Box (Revealed on clicking "Yeah, Sure") -->
+            <!-- Protected PhonePe QR Box (No "Save image as..." menu) -->
+      <div id="qr-container" class="qr-container hidden">
+        <div class="qr-box-protected" role="img" aria-label="PhonePe UPI QR Code"></div>
+        <span class="qr-hint">Scan with PhonePe, GPay, or Paytm</span>
+      </div>
+
+
+      <div class="modal-actions">
+        <button type="button" class="btn-no" id="btn-no">No, thanks</button>
+        <button type="button" class="btn-yes" id="btn-yes">Yeah, Sure</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
